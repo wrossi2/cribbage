@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#153d32"/>
+  <rect x="106" y="65" width="300" height="382" rx="28" fill="#fffaf0" transform="rotate(-8 256 256)"/>
+  <path d="M170 130h45v25h-20v26h-25zm0 69h45v25h-20v26h-25zm0 69h45v25h-20v26h-25zm0 69h45v25h-20v26h-25z" fill="#b32636" transform="rotate(-8 256 256)"/>
+  <text x="256" y="294" fill="#b32636" font-family="Georgia,serif" font-size="180" font-weight="700" text-anchor="middle">♣</text>
+</svg>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#153d32">
+    <meta name="description" content="Play a game of cribbage against the computer, online or offline.">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+    <title>Cribbage</title>
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">A classic card game</p>
+          <h1>Cribbage</h1>
+        </div>
+        <button id="install" class="install-button" type="button" hidden>Install app</button>
+      </header>
+
+      <section class="game-layout" aria-label="Cribbage game">
+        <aside class="crib-board" aria-label="Cribbage board">
+          <div class="board-heading">
+            <h2>Board</h2>
+          </div>
+          <div class="board-scores">
+            <div id="ai-player" class="board-player" role="group">
+              <span>Computer</span>
+              <strong id="ai-score" class="score">0</strong>
+            </div>
+            <div id="human-player" class="board-player" role="group">
+              <span>You</span>
+              <strong id="human-score" class="score">0</strong>
+            </div>
+          </div>
+          <div id="peg-board" class="peg-board" role="img" aria-label="Scores are tracked on the board to 121"></div>
+          <div class="board-legend">
+            <span><i class="computer-peg"></i>Computer</span>
+            <span><i class="player-peg"></i>You</span>
+          </div>
+        </aside>
+
+        <section class="game-area" aria-label="Cards and play">
+          <div class="opponent-area">
+            <div class="hand-heading">
+              <h2 id="ai-hand-label">My (computer's) hand</h2>
+              <span id="ai-hand-count" class="muted"></span>
+            </div>
+            <div id="ai-hand" class="hand opponent-hand" aria-label="Computer's cards"></div>
+          </div>
+
+          <div class="play-area">
+            <div class="play-summary">
+              <span id="play-count" class="play-count">Count: 0</span>
+              <span id="crib-status" class="crib-status"></span>
+            </div>
+            <div id="played-cards" class="played-cards" aria-label="Cards in play"></div>
+            <div class="cut-area">
+              <span class="cut-label">Deck</span>
+              <div id="cut-card" class="cut-card" aria-label="Deck and cut card"></div>
+            </div>
+          </div>
+
+          <div class="player-area">
+            <div class="hand-heading">
+              <h2 id="human-hand-label">Your hand</h2>
+              <span id="selection-help" class="muted"></span>
+            </div>
+            <div id="human-hand" class="hand" aria-label="Your cards"></div>
+          </div>
+
+          <section class="controls" aria-label="Game controls">
+            <p id="message" class="message" role="status" aria-live="polite">Start a new hand when you're ready.</p>
+            <div class="button-row">
+              <button id="action" class="action-button" type="button">Deal cards</button>
+              <button id="hint" class="secondary-button" type="button" hidden>Hint</button>
+            </div>
+          </section>
+        </section>
+      </section>
+
+      <footer>
+        <span>© 1999–2026 William Rossi</span>
+        <a href="rules.html">How to play</a>
+      </footer>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
